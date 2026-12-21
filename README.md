@@ -6,13 +6,19 @@ This repository is a home for my notes, projects, and ideas — including work r
 
 ## What's here
 
-- **Notes** — ideas, meeting notes, and things to remember
-- **Projects** — small projects and experiments
-- **Documents** — drafts and reference material
+- [Templates](templates/) — meeting minutes, professional emails, and checklists
+- [Job applications](job-applications/) — application tracker and follow-ups
+- [Procedures](procedures/) — PA procedures handbook
+- [Dashboard](dashboard/) — PA Role Dashboard notes and backup information
+- [Notes](notes/) — ideas, meeting notes, and things to remember
+- [Projects](projects/) — small projects and experiments
+- [Documents](documents/) — drafts and reference material
 
-## Getting started
+## Rules for this repo
 
-This repo is just getting started. New folders and files will be added as projects grow.
+- Keep it private.
+- No passport or ID copies, passwords, or company-confidential documents.
+- Replace placeholders in `[brackets]` when using a template.
 
 ---
 
