@@ -1,1 +1,1 @@
-{"commands": [{"id": "cmd-20261228-017", "action": "system_status", "args": {}, "issued_at": "2026-12-28T13:39:00+04:00", "note": "Omar approved wmctrl install in Bold; wmctrl already installed on HOPE, confirming status"}]}
+{"commands": [{"id": "cmd-20261228-mobile19", "action": "close_app", "args": {"app": "youtube", "title": "YouTube"}, "issued_at": "2026-12-28T13:52:00+04:00", "note": "Omar voice via Bold command 19: Close YouTube."}]}
