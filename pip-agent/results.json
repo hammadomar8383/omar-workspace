@@ -160,6 +160,13 @@
         "agent_kept_running": true
       },
       "at": "2026-12-28T09:34:42.483100+00:00"
+    },
+    {
+      "id": "cmd-20261228-016",
+      "action": "install_app",
+      "status": "pending_approval",
+      "detail": "Waiting for Omar to approve in Pip Agent panel.",
+      "at": "2026-12-28T09:36:07.027271+00:00"
     }
   ]
 }
