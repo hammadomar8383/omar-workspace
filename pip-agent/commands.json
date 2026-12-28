@@ -48,6 +48,15 @@
       "omar_approved": true,
       "approved_via": "bold",
       "approved_at": "2026-12-28T09:57:45.956132Z"
+    },
+    {
+      "id": "bold-20-my73veq8",
+      "action": "open_url",
+      "args": {
+        "url": "https://www.youtube.com"
+      },
+      "issued_at": "2026-12-28T09:59:37.016Z",
+      "note": "Omar via Bold (direct): Open YouTube on HOPE"
     }
   ]
 }
