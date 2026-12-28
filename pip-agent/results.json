@@ -457,6 +457,13 @@
       "status": "rejected",
       "detail": "Unknown action \u2014 not on Pip Agent allowlist.",
       "at": "2026-12-28T11:08:58.210552+00:00"
+    },
+    {
+      "id": "bold-24-my76c5qh",
+      "action": "open_app",
+      "status": "done",
+      "detail": "Opened pip-os",
+      "at": "2026-12-28T11:09:20.965355+00:00"
     }
   ]
 }
