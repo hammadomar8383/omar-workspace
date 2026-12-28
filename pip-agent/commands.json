@@ -1,1 +1,1 @@
-{"commands": [{"id": "cmd-20261228-mobile19b", "action": "close_apps", "args": {"scope": "youtube", "app": "youtube", "title": "YouTube"}, "issued_at": "2026-12-28T13:54:00+04:00", "note": "Omar voice via Bold 19: Close YouTube (close_app rejected, retry close_apps)"}]}
+{"commands": [{"id": "cmd-20261228-019c", "action": "run_command", "args": {"command": "wmctrl -c YouTube; echo youtube-close-sent"}, "issued_at": "2026-12-28T13:55:00+04:00", "note": "Omar voice command 19 via Bold: Close YouTube."}]}
