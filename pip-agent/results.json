@@ -432,6 +432,17 @@
       "status": "pending_approval",
       "detail": "Waiting for Omar to approve in Pip Agent panel.",
       "at": "2026-12-28T10:31:42.414984+00:00"
+    },
+    {
+      "id": "cmd-20261228-1432-anydesk-running",
+      "action": "run_command",
+      "status": "failed",
+      "detail": {
+        "command": "which anydesk; anydesk --get-id; pgrep -a anydesk",
+        "exit_code": 1,
+        "output": "/bin/bash: line 1: anydesk: command not found\n"
+      },
+      "at": "2026-12-28T10:32:06.134252+00:00"
     }
   ]
 }
