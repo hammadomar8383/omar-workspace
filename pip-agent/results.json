@@ -464,6 +464,29 @@
       "status": "done",
       "detail": "Opened pip-os",
       "at": "2026-12-28T11:09:20.965355+00:00"
+    },
+    {
+      "id": "bold-approval-7-retry-1798456168",
+      "action": "run_command",
+      "status": "rejected",
+      "detail": "Unknown action \u2014 not on Pip Agent allowlist.",
+      "at": "2026-12-28T11:10:24.731001+00:00"
+    },
+    {
+      "id": "bold-approval-7-status-1798456168",
+      "action": "system_status",
+      "status": "done",
+      "detail": {
+        "hostname": "Hope",
+        "os": "Linux 7.0.0-56-generic",
+        "disk_free_gb": 16.7,
+        "disk_total_gb": 36.3,
+        "uptime_hours": 0.1,
+        "battery_percent": 98,
+        "battery_status": "Discharging",
+        "wifi_ssid": "H155-383_6BD9_5G"
+      },
+      "at": "2026-12-28T11:10:26.775463+00:00"
     }
   ]
 }
