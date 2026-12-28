@@ -425,6 +425,13 @@
         "wifi_ssid": "H155-383_6BD9_5G"
       },
       "at": "2026-12-28T10:30:59.191544+00:00"
+    },
+    {
+      "id": "cmd-20261228-1432-anydesk-running",
+      "action": "run_command",
+      "status": "pending_approval",
+      "detail": "Waiting for Omar to approve in Pip Agent panel.",
+      "at": "2026-12-28T10:31:42.414984+00:00"
     }
   ]
 }
