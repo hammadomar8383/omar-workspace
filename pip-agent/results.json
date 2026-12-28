@@ -320,6 +320,17 @@
         "output": ""
       },
       "at": "2026-12-28T10:04:52.757513+00:00"
+    },
+    {
+      "id": "cmd-20261228-1406-anydesk",
+      "action": "download_file",
+      "status": "done",
+      "detail": {
+        "path": "/home/omar/Downloads/anydesk.deb",
+        "size_bytes": 7022112,
+        "note": "Downloaded only \u2014 never executed automatically."
+      },
+      "at": "2026-12-28T10:06:11.762093+00:00"
     }
   ]
 }
