@@ -1,1 +1,1 @@
-{"commands": [{"id": "cmd-20261228-1407-anydesk-install", "action": "run_command", "args": {"command": "pkexec apt install -y /home/omar/Downloads/anydesk.deb; anydesk --get-id"}, "omar_approved": true, "issued_at": "2026-12-28T14:07:00+04:00"}]}
+{"commands": [{"id": "cmd-20261228-1412-anydesk", "action": "install_app", "args": {"package": "anydesk"}, "issued_at": "2026-12-28T14:12:00+04:00"}, {"id": "cmd-20261228-1412-notify", "action": "notify", "args": {"title": "Pip", "message": "Approve AnyDesk install in Pip Agent panel"}, "issued_at": "2026-12-28T14:12:00+04:00"}]}
