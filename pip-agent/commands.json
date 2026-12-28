@@ -1,1 +1,29 @@
-{"commands": [{"id": "cmd-20261228-017", "action": "run_command", "args": {"command": "wmctrl -c YouTube"}, "omar_approved": true, "issued_at": "2026-12-28T13:57:00+04:00"}]}
+{
+  "commands": [
+    {
+      "id": "cmd-20261228-017",
+      "action": "run_command",
+      "args": {
+        "command": "wmctrl -c YouTube"
+      },
+      "omar_approved": true,
+      "issued_at": "2026-12-28T13:57:00+04:00"
+    },
+    {
+      "id": "cmd-20261228-mobile19-stop",
+      "action": "media_control",
+      "args": {
+        "command": "stop"
+      },
+      "issued_at": "2026-12-28T14:03:00+04:00",
+      "note": "Omar voice via Bold 19: Close YouTube - stop playback now"
+    },
+    {
+      "id": "cmd-20261228-mobile19-status",
+      "action": "system_status",
+      "args": {},
+      "issued_at": "2026-12-28T14:03:00+04:00",
+      "note": "Battery/status after voice 19"
+    }
+  ]
+}
