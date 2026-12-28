@@ -20,6 +20,18 @@
       "omar_approved": true,
       "approved_via": "bold",
       "approved_at": "2026-12-28T09:55:02.175Z"
+    },
+    {
+      "id": "bold-approval-3-my73r84k",
+      "action": "run_command",
+      "args": {
+        "command": "wmctrl -c YouTube; echo youtube-close-sent"
+      },
+      "issued_at": "2026-12-28T09:56:21.860Z",
+      "note": "Omar approved in Bold: Close YouTube on HOPE",
+      "omar_approved": true,
+      "approved_via": "bold",
+      "approved_at": "2026-12-28T09:56:21.860Z"
     }
   ]
 }
