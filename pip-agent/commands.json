@@ -1,1 +1,1 @@
-{"commands": [{"id": "cmd-20261228-1432-anydesk-running", "action": "run_command", "args": {"command": "which anydesk; anydesk --get-id; pgrep -a anydesk"}, "omar_approved": true, "issued_at": "2026-12-28T14:32:00+04:00"}]}
+{"commands": [{"id": "cmd-20261228-1508-stop-remote", "action": "run_command", "args": {"command": "pkill -f pip-remote; pkill ydotoold; echo stopped"}, "omar_approved": true, "issued_at": "2026-12-28T15:08:00+04:00"}]}
