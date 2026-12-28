@@ -1,1 +1,1 @@
-{"commands": [{"id": "cmd-20261228-007", "action": "close_apps", "args": {"scope": "pip_apps"}, "issued_at": "2026-12-28T13:03:00+04:00"}, {"id": "cmd-20261228-008", "action": "notify", "args": {"title": "Pip", "body": "Closing Pip apps on HOPE, partner."}, "issued_at": "2026-12-28T13:03:00+04:00"}]}
+{"commands": [{"id": "cmd-20261228-009", "action": "open_url", "args": {"url": "https://www.youtube.com"}, "issued_at": "2026-12-28T13:06:00+04:00"}]}
