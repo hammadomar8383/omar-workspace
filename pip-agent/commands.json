@@ -3,29 +3,30 @@
     {
       "id": "bold-24-my76c5qh",
       "action": "open_app",
-      "args": {
-        "app": "pip-os"
-      },
+      "args": { "app": "pip-os" },
       "issued_at": "2026-12-28T11:08:37.769Z",
       "note": "Omar via Bold (direct): Open Pip OS"
     },
     {
       "id": "bold-approval-7-media-1798456234",
       "action": "media_control",
-      "args": {
-        "command": "stop"
-      },
+      "args": { "command": "stop" },
       "issued_at": "2026-12-28T11:10:34Z",
       "note": "Omar approved closing YouTube in Bold; stop playback on HOPE"
     },
     {
       "id": "bold-25",
       "action": "open_app",
-      "args": {
-        "app": "pa-dashboard"
-      },
+      "args": { "app": "pa-dashboard" },
       "issued_at": "2026-12-28T11:29:53.685Z",
       "note": "Omar via Bold (direct): Open PA Dashboard"
+    },
+    {
+      "id": "cmd-20261228-161129-26",
+      "action": "speak",
+      "args": { "text": "Yes Omar, I am ready. HOPE is online and listening — tell me what to do." },
+      "issued_at": "2026-12-28T12:11:29Z",
+      "note": "Omar via Bold voice (command 26): So, are you ready now?"
     }
   ]
 }
