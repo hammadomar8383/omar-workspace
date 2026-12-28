@@ -409,6 +409,22 @@
         "output": ""
       },
       "at": "2026-12-28T10:24:56.483617+00:00"
+    },
+    {
+      "id": "cmd-20261228-1431-anydesk-check",
+      "action": "system_status",
+      "status": "done",
+      "detail": {
+        "hostname": "Hope",
+        "os": "Linux 7.0.0-56-generic",
+        "disk_free_gb": 17.8,
+        "disk_total_gb": 36.3,
+        "uptime_hours": 2.3,
+        "battery_percent": 100,
+        "battery_status": "Full",
+        "wifi_ssid": "H155-383_6BD9_5G"
+      },
+      "at": "2026-12-28T10:30:59.191544+00:00"
     }
   ]
 }
