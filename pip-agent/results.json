@@ -75,6 +75,13 @@
       "status": "done",
       "detail": "Notification shown: Pip",
       "at": "2026-12-28T09:03:36.568212+00:00"
+    },
+    {
+      "id": "cmd-20261228-009",
+      "action": "open_url",
+      "status": "done",
+      "detail": "Opened https://www.youtube.com",
+      "at": "2026-12-28T09:06:22.681077+00:00"
     }
   ]
 }
