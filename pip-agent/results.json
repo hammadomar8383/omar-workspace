@@ -204,6 +204,13 @@
       "status": "failed",
       "detail": "Only scope 'pip_apps' is allowed (PA Dashboard, Pip Music Mixer, Pip Video Studio, Pip OS). Unrelated apps are never closed.",
       "at": "2026-12-28T09:52:57.039417+00:00"
+    },
+    {
+      "id": "cmd-20261228-019c",
+      "action": "run_command",
+      "status": "pending_approval",
+      "detail": "Waiting for Omar to approve in Pip Agent panel.",
+      "at": "2026-12-28T09:54:21.498601+00:00"
     }
   ]
 }
