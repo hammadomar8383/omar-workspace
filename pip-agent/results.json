@@ -259,6 +259,17 @@
         "wifi_ssid": "H155-383_6BD9_5G"
       },
       "at": "2026-12-28T09:57:33.313896+00:00"
+    },
+    {
+      "id": "bold-approval-2-my73sf9a",
+      "action": "run_command",
+      "status": "failed",
+      "detail": {
+        "command": "wmctrl -c YouTube",
+        "exit_code": 1,
+        "output": ""
+      },
+      "at": "2026-12-28T09:58:18.065560+00:00"
     }
   ]
 }
