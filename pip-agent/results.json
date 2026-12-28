@@ -1,7 +1,7 @@
 {
-  "agent_version": "3.0",
+  "agent_version": "3.3",
   "hostname": "Hope",
-  "last_seen": "2026-12-28T11:30:30.921504+00:00",
+  "last_seen": "2026-12-28T12:28:31.354564+00:00",
   "results": [
     {
       "id": "cmd-20261228-001",
@@ -449,6 +449,22 @@
       "detail": "Opened pa-dashboard",
       "at": "2026-12-28T11:30:29.595724+00:00",
       "agent_version": "3.0"
+    },
+    {
+      "id": "cmd-20261228-161129-26",
+      "action": "speak",
+      "status": "done",
+      "detail": "Speaking via spd-say",
+      "at": "2026-12-28T12:28:30.738771+00:00",
+      "agent_version": "3.3"
+    },
+    {
+      "id": "bold-26",
+      "action": "speak",
+      "status": "done",
+      "detail": "Speaking via spd-say",
+      "at": "2026-12-28T12:28:30.743802+00:00",
+      "agent_version": "3.3"
     }
   ]
 }
