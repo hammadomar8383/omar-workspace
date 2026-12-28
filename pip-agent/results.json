@@ -22,6 +22,20 @@
         "wifi_ssid": "H155-383_6BD9_5G"
       },
       "at": "2026-12-28T08:35:07.524352+00:00"
+    },
+    {
+      "id": "cmd-20261228-003",
+      "action": "notify",
+      "status": "done",
+      "detail": "Notification shown: Pip from your phone",
+      "at": "2026-12-28T08:39:15.304896+00:00"
+    },
+    {
+      "id": "cmd-20261228-004",
+      "action": "open_app",
+      "status": "done",
+      "detail": "Opened pip-music-mixer",
+      "at": "2026-12-28T08:39:15.307063+00:00"
     }
   ]
 }
