@@ -24,6 +24,18 @@
       "args": {},
       "issued_at": "2026-12-28T14:03:00+04:00",
       "note": "Battery/status after voice 19"
+    },
+    {
+      "id": "bold-approval-2-my73sf9a",
+      "action": "run_command",
+      "args": {
+        "command": "wmctrl -c YouTube"
+      },
+      "issued_at": "2026-12-28T09:57:17.758Z",
+      "note": "Omar approved in Bold: Close YouTube on HOPE",
+      "omar_approved": true,
+      "approved_via": "bold",
+      "approved_at": "2026-12-28T09:57:17.758Z"
     }
   ]
 }
