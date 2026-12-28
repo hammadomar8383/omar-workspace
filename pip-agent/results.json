@@ -50,6 +50,31 @@
       "status": "done",
       "detail": "Notification shown: Pip Mobile Remote",
       "at": "2026-12-28T08:41:20.112429+00:00"
+    },
+    {
+      "id": "cmd-20261228-007",
+      "action": "close_apps",
+      "status": "done",
+      "detail": {
+        "scope": "pip_apps",
+        "windows_closed": [],
+        "servers_stopped": [
+          "Pip OS (Firefox)",
+          "PA Dashboard server",
+          "Pip Video Studio server",
+          "Pip Music Mixer server"
+        ],
+        "window_tool": "none (wmctrl/xdotool not installed \u2014 servers stopped, tabs may show disconnected)",
+        "agent_kept_running": true
+      },
+      "at": "2026-12-28T09:03:36.536228+00:00"
+    },
+    {
+      "id": "cmd-20261228-008",
+      "action": "notify",
+      "status": "done",
+      "detail": "Notification shown: Pip",
+      "at": "2026-12-28T09:03:36.568212+00:00"
     }
   ]
 }
