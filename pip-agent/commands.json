@@ -1,1 +1,1 @@
-{"commands": [{"id": "cmd-20261228-014", "action": "open_url", "args": {"url": "https://www.youtube.com"}, "issued_at": "2026-12-28T13:32:00+04:00"}]}
+{"commands": [{"id": "cmd-20261228-015", "action": "close_apps", "args": {"scope": "pip_apps"}, "issued_at": "2026-12-28T13:34:30+04:00"}]}
