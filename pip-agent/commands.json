@@ -24,6 +24,27 @@
         "url": "https://www.youtube.com"
       },
       "issued_at": "2026-12-28T14:21:51.574147+04:00"
+    },
+    {
+      "id": "bold-23-my74q02c",
+      "action": "close_apps",
+      "args": {
+        "scope": "pip_apps"
+      },
+      "issued_at": "2026-12-28T10:23:24.372Z",
+      "note": "Omar via Bold (direct): Close apps + YouTube on HOPE"
+    },
+    {
+      "id": "bold-23-my74q02c-yt",
+      "action": "run_command",
+      "args": {
+        "command": "wmctrl -c YouTube"
+      },
+      "issued_at": "2026-12-28T10:23:24.372Z",
+      "note": "Omar via Bold (direct): Close apps + YouTube on HOPE",
+      "omar_approved": true,
+      "approved_via": "bold",
+      "approved_at": "2026-12-28T10:23:24.372Z"
     }
   ]
 }
