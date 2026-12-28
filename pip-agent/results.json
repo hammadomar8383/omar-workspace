@@ -450,6 +450,13 @@
       "status": "rejected",
       "detail": "Unknown action \u2014 not on Pip Agent allowlist.",
       "at": "2026-12-28T11:07:33.725702+00:00"
+    },
+    {
+      "id": "bold-approval-7-my76bdbw",
+      "action": "run_command",
+      "status": "rejected",
+      "detail": "Unknown action \u2014 not on Pip Agent allowlist.",
+      "at": "2026-12-28T11:08:58.210552+00:00"
     }
   ]
 }
