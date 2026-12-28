@@ -17,6 +17,15 @@
       },
       "issued_at": "2026-12-28T11:10:34Z",
       "note": "Omar approved closing YouTube in Bold; stop playback on HOPE"
+    },
+    {
+      "id": "bold-25",
+      "action": "open_app",
+      "args": {
+        "app": "pa-dashboard"
+      },
+      "issued_at": "2026-12-28T11:29:53.685Z",
+      "note": "Omar via Bold (direct): Open PA Dashboard"
     }
   ]
 }
