@@ -10,21 +10,13 @@
       "note": "Omar via Bold (direct): Open Pip OS"
     },
     {
-      "id": "bold-approval-7-retry-1798456168",
-      "action": "run_command",
+      "id": "bold-approval-7-media-1798456234",
+      "action": "media_control",
       "args": {
-        "command": "wmctrl -c YouTube"
+        "command": "stop"
       },
-      "omar_approved": true,
-      "issued_at": "2026-12-28T11:09:28Z",
-      "note": "Omar approved in Bold: Close YouTube on HOPE"
-    },
-    {
-      "id": "bold-approval-7-status-1798456168",
-      "action": "system_status",
-      "args": {},
-      "issued_at": "2026-12-28T11:09:28Z",
-      "note": "Battery/status for Bold after approval 7"
+      "issued_at": "2026-12-28T11:10:34Z",
+      "note": "Omar approved closing YouTube in Bold; stop playback on HOPE"
     }
   ]
 }
