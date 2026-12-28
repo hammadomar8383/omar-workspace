@@ -236,6 +236,29 @@
         "output": "youtube-close-sent\nCannot get client list properties.\n(_NET_CLIENT_LIST or _WIN_CLIENT_LIST)\n"
       },
       "at": "2026-12-28T09:56:55.138477+00:00"
+    },
+    {
+      "id": "cmd-20261228-mobile19-stop",
+      "action": "media_control",
+      "status": "failed",
+      "detail": "playerctl not installed yet \u2014 ask Pip to install it (approval tap), then media keys work.",
+      "at": "2026-12-28T09:57:33.290594+00:00"
+    },
+    {
+      "id": "cmd-20261228-mobile19-status",
+      "action": "system_status",
+      "status": "done",
+      "detail": {
+        "hostname": "Hope",
+        "os": "Linux 7.0.0-56-generic",
+        "disk_free_gb": 19.2,
+        "disk_total_gb": 36.3,
+        "uptime_hours": 1.8,
+        "battery_percent": 97,
+        "battery_status": "Charging",
+        "wifi_ssid": "H155-383_6BD9_5G"
+      },
+      "at": "2026-12-28T09:57:33.313896+00:00"
     }
   ]
 }
