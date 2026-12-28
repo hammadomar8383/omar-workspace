@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "id": "cmd-20261228-001",
+      "action": "notify",
+      "status": "done",
+      "detail": "Notification shown: Pip Agent",
+      "at": "2026-12-28T08:35:07.483727+00:00"
+    },
+    {
+      "id": "cmd-20261228-002",
+      "action": "system_status",
+      "status": "done",
+      "detail": {
+        "hostname": "Hope",
+        "os": "Linux 7.0.0-56-generic",
+        "disk_free_gb": 19.3,
+        "disk_total_gb": 36.3,
+        "uptime_hours": 0.4,
+        "battery_percent": 40,
+        "battery_status": "Discharging",
+        "wifi_ssid": "H155-383_6BD9_5G"
+      },
+      "at": "2026-12-28T08:35:07.524352+00:00"
+    }
+  ]
+}
