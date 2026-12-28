@@ -443,6 +443,13 @@
         "output": "/bin/bash: line 1: anydesk: command not found\n"
       },
       "at": "2026-12-28T10:32:06.134252+00:00"
+    },
+    {
+      "id": "cmd-20261228-1508-stop-remote",
+      "action": "run_command",
+      "status": "rejected",
+      "detail": "Unknown action \u2014 not on Pip Agent allowlist.",
+      "at": "2026-12-28T11:07:33.725702+00:00"
     }
   ]
 }
