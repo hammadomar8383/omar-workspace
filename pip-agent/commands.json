@@ -1,1 +1,25 @@
-{"commands": [{"id": "cmd-20261228-019c", "action": "run_command", "args": {"command": "wmctrl -c YouTube; echo youtube-close-sent"}, "issued_at": "2026-12-28T13:55:00+04:00", "note": "Omar voice command 19 via Bold: Close YouTube."}]}
+{
+  "commands": [
+    {
+      "id": "cmd-20261228-019c",
+      "action": "run_command",
+      "args": {
+        "command": "wmctrl -c YouTube; echo youtube-close-sent"
+      },
+      "issued_at": "2026-12-28T13:55:00+04:00",
+      "note": "Omar voice command 19 via Bold: Close YouTube."
+    },
+    {
+      "id": "bold-approval-5-my73pin3",
+      "action": "run_command",
+      "args": {
+        "command": "wmctrl -c YouTube; echo youtube-close-sent"
+      },
+      "issued_at": "2026-12-28T09:55:02.175Z",
+      "note": "Omar approved in Bold: Close YouTube on HOPE",
+      "omar_approved": true,
+      "approved_via": "bold",
+      "approved_at": "2026-12-28T09:55:02.175Z"
+    }
+  ]
+}
