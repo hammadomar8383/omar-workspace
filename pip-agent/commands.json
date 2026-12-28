@@ -1,1 +1,1 @@
-{"commands": [{"id": "cmd-20261228-009", "action": "open_url", "args": {"url": "https://www.youtube.com"}, "issued_at": "2026-12-28T13:06:00+04:00"}]}
+{"commands": [{"id": "cmd-20261228-010", "action": "open_app", "args": {"app": "pip-music-mixer"}, "issued_at": "2026-12-28T13:16:00+04:00"}, {"id": "cmd-20261228-011", "action": "system_status", "args": {}, "issued_at": "2026-12-28T13:16:00+04:00"}]}
