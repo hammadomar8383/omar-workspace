@@ -270,6 +270,17 @@
         "output": ""
       },
       "at": "2026-12-28T09:58:18.065560+00:00"
+    },
+    {
+      "id": "bold-approval-4-1798451865",
+      "action": "run_command",
+      "status": "failed",
+      "detail": {
+        "command": "wmctrl -c YouTube",
+        "exit_code": 1,
+        "output": ""
+      },
+      "at": "2026-12-28T09:58:20.673296+00:00"
     }
   ]
 }
