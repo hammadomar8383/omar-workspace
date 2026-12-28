@@ -398,6 +398,17 @@
       "status": "pending_approval",
       "detail": "Waiting for Omar to approve in Pip Agent panel.",
       "at": "2026-12-28T10:24:24.987482+00:00"
+    },
+    {
+      "id": "bold-23-my74q02c-yt",
+      "action": "run_command",
+      "status": "failed",
+      "detail": {
+        "command": "wmctrl -c YouTube",
+        "exit_code": 1,
+        "output": ""
+      },
+      "at": "2026-12-28T10:24:56.483617+00:00"
     }
   ]
 }
