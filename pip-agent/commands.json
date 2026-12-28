@@ -1,1 +1,25 @@
-{"commands": [{"id": "cmd-20261228-1508-stop-remote", "action": "run_command", "args": {"command": "pkill -f pip-remote; pkill ydotoold; echo stopped"}, "omar_approved": true, "issued_at": "2026-12-28T15:08:00+04:00"}]}
+{
+  "commands": [
+    {
+      "id": "cmd-20261228-1508-stop-remote",
+      "action": "run_command",
+      "args": {
+        "command": "pkill -f pip-remote; pkill ydotoold; echo stopped"
+      },
+      "omar_approved": true,
+      "issued_at": "2026-12-28T15:08:00+04:00"
+    },
+    {
+      "id": "bold-approval-7-my76bdbw",
+      "action": "run_command",
+      "args": {
+        "command": "wmctrl -c YouTube"
+      },
+      "issued_at": "2026-12-28T11:08:00.956Z",
+      "note": "Omar approved in Bold: Close YouTube on HOPE",
+      "omar_approved": true,
+      "approved_via": "bold",
+      "approved_at": "2026-12-28T11:08:00.956Z"
+    }
+  ]
+}
