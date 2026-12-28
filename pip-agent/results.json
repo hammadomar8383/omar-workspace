@@ -349,6 +349,20 @@
         "output": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nSolving dependencies...\nSome packages could not be installed. This may mean that you have\nrequested an impossible situation or if you are using the unstable\ndistribution that some required packages have not yet been created\nor been moved out of Incoming.\nThe following information may help to resolve the situation:\n\nUnsatisfied dependencies:\n anydesk : Depends: libgtk2.0-0 (>= 2.20.1)\n           Depends: libgtkglext1 but it is not installable\n\nWARNING: apt does not have a stable CLI interface. Use with caution in scripts.\n\nError: Unable to satisfy dependencies. Reached two conflicting assignments:\n   1. anydesk:amd64=6.3.2 is selected for install\n   2. anydesk:amd64 Depends libgtkglext1\n      but none of the choices are installable:\n      [no choices]\n/bin/bash: line 1: anydesk: command not found\n"
       },
       "at": "2026-12-28T10:07:02.220206+00:00"
+    },
+    {
+      "id": "cmd-20261228-1412-anydesk",
+      "action": "install_app",
+      "status": "pending_approval",
+      "detail": "Waiting for Omar to approve in Pip Agent panel.",
+      "at": "2026-12-28T10:12:05.416386+00:00"
+    },
+    {
+      "id": "cmd-20261228-1412-notify",
+      "action": "notify",
+      "status": "done",
+      "detail": "Notification shown: Pip",
+      "at": "2026-12-28T10:12:05.429017+00:00"
     }
   ]
 }
