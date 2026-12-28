@@ -363,6 +363,13 @@
       "status": "done",
       "detail": "Notification shown: Pip",
       "at": "2026-12-28T10:12:05.429017+00:00"
+    },
+    {
+      "id": "cmd-20261228-1412-anydesk",
+      "action": "install_app",
+      "status": "failed",
+      "detail": "Password prompt was cancelled/failed. Omar: approve again and enter your HOPE password in the popup (Pip never sees/stores it). E: Unable to locate package anydesk\n",
+      "at": "2026-12-28T10:12:12.870674+00:00"
     }
   ]
 }
