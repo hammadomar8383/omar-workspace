@@ -137,6 +137,13 @@
       "status": "done",
       "detail": "Opened https://www.youtube.com",
       "at": "2026-12-28T09:24:21.466305+00:00"
+    },
+    {
+      "id": "cmd-20261228-014",
+      "action": "open_url",
+      "status": "done",
+      "detail": "Opened https://www.youtube.com",
+      "at": "2026-12-28T09:32:15.788033+00:00"
     }
   ]
 }
