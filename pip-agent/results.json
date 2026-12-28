@@ -36,6 +36,20 @@
       "status": "done",
       "detail": "Opened pip-music-mixer",
       "at": "2026-12-28T08:39:15.307063+00:00"
+    },
+    {
+      "id": "cmd-20261228-005",
+      "action": "notify",
+      "status": "done",
+      "detail": "Notification shown: Ping HOPE",
+      "at": "2026-12-28T08:41:20.076902+00:00"
+    },
+    {
+      "id": "cmd-20261228-006",
+      "action": "notify",
+      "status": "done",
+      "detail": "Notification shown: Pip Mobile Remote",
+      "at": "2026-12-28T08:41:20.112429+00:00"
     }
   ]
 }
