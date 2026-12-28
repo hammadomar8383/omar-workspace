@@ -57,6 +57,15 @@
       },
       "issued_at": "2026-12-28T09:59:37.016Z",
       "note": "Omar via Bold (direct): Open YouTube on HOPE"
+    },
+    {
+      "id": "bold-21-my73x0l5",
+      "action": "close_apps",
+      "args": {
+        "scope": "pip_apps"
+      },
+      "issued_at": "2026-12-28T10:00:52.001Z",
+      "note": "Omar via Bold (direct): Close Pip apps on HOPE"
     }
   ]
 }
