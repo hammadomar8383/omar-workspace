@@ -1,0 +1,1 @@
+{"commands": [{"id": "cmd-20261228-001", "action": "notify", "args": {"title": "Pip Agent", "body": "Hello Omar, partner! JARVIS mode is alive on HOPE."}, "issued_at": "2026-12-28T12:35:00+04:00", "note": "first remote command"}, {"id": "cmd-20261228-002", "action": "system_status", "args": {}, "issued_at": "2026-12-28T12:35:00+04:00", "note": "first status check"}]}
