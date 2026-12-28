@@ -112,6 +112,17 @@
       "status": "pending_approval",
       "detail": "Waiting for Omar to approve in Pip Agent panel.",
       "at": "2026-12-28T09:18:47.075484+00:00"
+    },
+    {
+      "id": "cmd-20261228-012",
+      "action": "run_command",
+      "status": "done",
+      "detail": {
+        "command": "gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-ac-type nothing; gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-battery-type nothing; gsettings set org.gnome.desktop.session idle-delay 0; gsettings set org.gnome.settings-daemon.plugins.power idle-dim false; echo HOPE-never-sleeps-set",
+        "exit_code": 0,
+        "output": "HOPE-never-sleeps-set\n"
+      },
+      "at": "2026-12-28T09:19:08.341602+00:00"
     }
   ]
 }
