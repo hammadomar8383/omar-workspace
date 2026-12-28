@@ -82,6 +82,29 @@
       "status": "done",
       "detail": "Opened https://www.youtube.com",
       "at": "2026-12-28T09:06:22.681077+00:00"
+    },
+    {
+      "id": "cmd-20261228-010",
+      "action": "open_app",
+      "status": "done",
+      "detail": "Opened pip-music-mixer",
+      "at": "2026-12-28T09:15:58.687601+00:00"
+    },
+    {
+      "id": "cmd-20261228-011",
+      "action": "system_status",
+      "status": "done",
+      "detail": {
+        "hostname": "Hope",
+        "os": "Linux 7.0.0-56-generic",
+        "disk_free_gb": 19.2,
+        "disk_total_gb": 36.3,
+        "uptime_hours": 1.1,
+        "battery_percent": 79,
+        "battery_status": "Charging",
+        "wifi_ssid": "H155-383_6BD9_5G"
+      },
+      "at": "2026-12-28T09:15:59.513327+00:00"
     }
   ]
 }
