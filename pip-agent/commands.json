@@ -1,1 +1,1 @@
-{"commands": [{"id": "cmd-20261228-1406-anydesk", "action": "download_file", "args": {"url": "https://download.anydesk.com/linux/anydesk_6.3.2-1_amd64.deb", "filename": "anydesk.deb"}, "issued_at": "2026-12-28T14:06:00+04:00"}]}
+{"commands": [{"id": "cmd-20261228-1407-anydesk-install", "action": "run_command", "args": {"command": "pkexec apt install -y /home/omar/Downloads/anydesk.deb; anydesk --get-id"}, "omar_approved": true, "issued_at": "2026-12-28T14:07:00+04:00"}]}
