@@ -197,6 +197,13 @@
       "status": "rejected",
       "detail": "Unknown action \u2014 not on Pip Agent allowlist.",
       "at": "2026-12-28T09:52:34.744690+00:00"
+    },
+    {
+      "id": "cmd-20261228-mobile19b",
+      "action": "close_apps",
+      "status": "failed",
+      "detail": "Only scope 'pip_apps' is allowed (PA Dashboard, Pip Music Mixer, Pip Video Studio, Pip OS). Unrelated apps are never closed.",
+      "at": "2026-12-28T09:52:57.039417+00:00"
     }
   ]
 }
