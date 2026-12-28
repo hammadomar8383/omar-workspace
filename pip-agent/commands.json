@@ -20,6 +20,15 @@
       "omar_approved": true,
       "approved_via": "bold",
       "approved_at": "2026-12-28T11:08:00.956Z"
+    },
+    {
+      "id": "bold-24-my76c5qh",
+      "action": "open_app",
+      "args": {
+        "app": "pip-os"
+      },
+      "issued_at": "2026-12-28T11:08:37.769Z",
+      "note": "Omar via Bold (direct): Open Pip OS"
     }
   ]
 }
