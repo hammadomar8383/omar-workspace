@@ -105,6 +105,13 @@
         "wifi_ssid": "H155-383_6BD9_5G"
       },
       "at": "2026-12-28T09:15:59.513327+00:00"
+    },
+    {
+      "id": "cmd-20261228-012",
+      "action": "run_command",
+      "status": "pending_approval",
+      "detail": "Waiting for Omar to approve in Pip Agent panel.",
+      "at": "2026-12-28T09:18:47.075484+00:00"
     }
   ]
 }
