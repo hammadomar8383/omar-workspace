@@ -487,6 +487,13 @@
         "wifi_ssid": "H155-383_6BD9_5G"
       },
       "at": "2026-12-28T11:10:26.775463+00:00"
+    },
+    {
+      "id": "bold-approval-7-media-1798456234",
+      "action": "media_control",
+      "status": "rejected",
+      "detail": "Unknown action \u2014 not on Pip Agent allowlist.",
+      "at": "2026-12-28T11:10:49.612374+00:00"
     }
   ]
 }
