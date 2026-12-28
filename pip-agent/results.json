@@ -144,6 +144,22 @@
       "status": "done",
       "detail": "Opened https://www.youtube.com",
       "at": "2026-12-28T09:32:15.788033+00:00"
+    },
+    {
+      "id": "cmd-20261228-015",
+      "action": "close_apps",
+      "status": "done",
+      "detail": {
+        "scope": "pip_apps",
+        "windows_closed": [],
+        "servers_stopped": [
+          "Pip Music Mixer server",
+          "Pip Video Studio server"
+        ],
+        "window_tool": "none (wmctrl/xdotool not installed \u2014 servers stopped, tabs may show disconnected)",
+        "agent_kept_running": true
+      },
+      "at": "2026-12-28T09:34:42.483100+00:00"
     }
   ]
 }
