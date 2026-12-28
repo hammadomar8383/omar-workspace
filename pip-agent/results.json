@@ -331,6 +331,13 @@
         "note": "Downloaded only \u2014 never executed automatically."
       },
       "at": "2026-12-28T10:06:11.762093+00:00"
+    },
+    {
+      "id": "cmd-20261228-1407-anydesk-install",
+      "action": "run_command",
+      "status": "pending_approval",
+      "detail": "Waiting for Omar to approve in Pip Agent panel.",
+      "at": "2026-12-28T10:06:33.998940+00:00"
     }
   ]
 }
