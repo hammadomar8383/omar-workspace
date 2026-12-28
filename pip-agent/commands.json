@@ -1,1 +1,29 @@
-{"commands": [{"id": "cmd-20261228-1412-anydesk", "action": "install_app", "args": {"package": "anydesk"}, "issued_at": "2026-12-28T14:12:00+04:00"}, {"id": "cmd-20261228-1412-notify", "action": "notify", "args": {"title": "Pip", "message": "Approve AnyDesk install in Pip Agent panel"}, "issued_at": "2026-12-28T14:12:00+04:00"}]}
+{
+  "commands": [
+    {
+      "id": "cmd-20261228-1412-anydesk",
+      "action": "install_app",
+      "args": {
+        "package": "anydesk"
+      },
+      "issued_at": "2026-12-28T14:12:00+04:00"
+    },
+    {
+      "id": "cmd-20261228-1412-notify",
+      "action": "notify",
+      "args": {
+        "title": "Pip",
+        "message": "Approve AnyDesk install in Pip Agent panel"
+      },
+      "issued_at": "2026-12-28T14:12:00+04:00"
+    },
+    {
+      "id": "cmd-20261228-142151-1",
+      "action": "open_url",
+      "args": {
+        "url": "https://www.youtube.com"
+      },
+      "issued_at": "2026-12-28T14:21:51.574147+04:00"
+    }
+  ]
+}
