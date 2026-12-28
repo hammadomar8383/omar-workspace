@@ -377,6 +377,27 @@
       "status": "done",
       "detail": "Opened https://www.youtube.com",
       "at": "2026-12-28T10:22:20.508724+00:00"
+    },
+    {
+      "id": "bold-23-my74q02c",
+      "action": "close_apps",
+      "status": "done",
+      "detail": {
+        "scope": "pip_apps",
+        "windows_closed": [],
+        "servers_stopped": [],
+        "window_tool": "wmctrl",
+        "agent_kept_running": true,
+        "note": "No Pip apps were open."
+      },
+      "at": "2026-12-28T10:24:24.948476+00:00"
+    },
+    {
+      "id": "bold-23-my74q02c-yt",
+      "action": "run_command",
+      "status": "pending_approval",
+      "detail": "Waiting for Omar to approve in Pip Agent panel.",
+      "at": "2026-12-28T10:24:24.987482+00:00"
     }
   ]
 }
