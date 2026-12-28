@@ -1,1 +1,1 @@
-{"commands": [{"id": "cmd-20261228-015", "action": "close_apps", "args": {"scope": "pip_apps"}, "issued_at": "2026-12-28T13:34:30+04:00"}]}
+{"commands": [{"id": "cmd-20261228-016", "action": "install_app", "args": {"package": "wmctrl"}, "issued_at": "2026-12-28T13:36:00+04:00", "note": "Window closing tool so close YouTube/apps truly closes windows"}]}
