@@ -225,6 +225,17 @@
       "status": "pending_approval",
       "detail": "Waiting for Omar to approve in Pip Agent panel.",
       "at": "2026-12-28T09:56:49.969422+00:00"
+    },
+    {
+      "id": "cmd-20261228-019c",
+      "action": "run_command",
+      "status": "done",
+      "detail": {
+        "command": "wmctrl -c YouTube; echo youtube-close-sent",
+        "exit_code": 0,
+        "output": "youtube-close-sent\nCannot get client list properties.\n(_NET_CLIENT_LIST or _WIN_CLIENT_LIST)\n"
+      },
+      "at": "2026-12-28T09:56:55.138477+00:00"
     }
   ]
 }
